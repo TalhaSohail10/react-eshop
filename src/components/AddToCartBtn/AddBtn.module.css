@@ -1,0 +1,24 @@
+.AddButton {
+    padding: 10px;
+    margin: 10px;
+    color: white;
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.473);
+    text-align: center;
+    background: rgba(255, 0, 0, 0.493);
+    border-radius: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    /* smooth animation */
+}
+
+.AddButton:hover {
+    /* transform: translate(); */
+    transform: scale(1.0);
+    /* slight zoom */
+     background: rgba(255, 0, 0, 0.493);
+    /* darker */
+    box-shadow: 0 5px 15px rgba(255, 0, 0, 0.4);
+}

@@ -1,0 +1,60 @@
+.BrandRibbon {
+    height: 70px;
+    width: 100%;
+    background-color: rgb(29, 28, 29);
+    display: grid;
+    rotate: -10deg;
+    padding: 0 5px;
+    overflow: hidden;
+
+}
+
+.BrandRibbon2 {
+    height: 70px;
+    width: 100%;
+    background-color: rgb(29, 28, 29);
+    display: grid;
+    rotate: 10deg;
+    position: relative;
+    bottom: 50px;
+    right: -10px;
+    padding: 0 5px;
+}
+
+.listItems {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    color: white;
+    font-family: "Anton", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+    font-size: small;
+
+
+
+}
+
+.main-ribbon {
+    height: 360px;
+    position: relative;
+    /* top: -130px; */
+    box-sizing: border-box;
+    position: relative;
+    bottom: 280px;
+    box-sizing: border-box;
+    overflow-x: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    /* background-color: aqua; */
+}
+
+.listItems>li {
+    color: rgb(255, 255, 255);
+    letter-spacing: 2px;
+}

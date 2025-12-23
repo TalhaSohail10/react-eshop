@@ -1,0 +1,23 @@
+.hero-container{
+    /* background-color: aqua; */
+
+    height: 120vh;
+    display: grid;
+    place-items: center;
+
+}
+
+
+.hero-container > h1{
+    padding: 1rem 0 0 5rem  ;
+    font-size: 6rem;
+    letter-spacing:1.8rem;
+}
+.hero-container > img{
+    /* background: #000; */
+    position: relative;
+    top:-110px;
+    height: 100vh;
+   width: auto;
+
+}
